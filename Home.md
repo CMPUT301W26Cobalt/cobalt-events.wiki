@@ -4,7 +4,7 @@ Welcome to the cobalt-events wiki!
 
 We are building an Event Lottery System Android app that lets people fairly sign up for popular community events without needing to be online at a specific time.
 
-# Members:
+## Members:
 
 | CCID | GitHub Username |
 |------|----------------|
@@ -15,25 +15,20 @@ We are building an Event Lottery System Android app that lets people fairly sign
 | spuri2 | Shreyanshpuri |
 | nfong | nickfongg |
 
-# Meetings:
-
-
-# Project Milestones 
-Part 1: 
-* [team.txt](https://github.com/CMPUT301W26Cobalt/cobalt-events/blob/main/team.txt)
-
-Part 2:
-
-* Product Backlog
-* Addressing Feedback
-* Sprint Board
-* Storyboard
+## Meetings:
 
 ## Team Conventions & Guidelines
 * **Naming Conventions:** [Define your standards for Java classes, variables, and methods here]
 * **Folder Structure:** [Explain the function of each folder and the types of files they contain]
 * **Commenting Standards:** [Define the minimum acceptable Javadoc/comments for each file]
 * **Merge Conflict Responsibility:** [Name the team member(s) responsible for resolving merge conflicts]
+
+---
+
+## Project Milestones 
+
+## Project Part 1: 
+* [team.txt](https://github.com/CMPUT301W26Cobalt/cobalt-events/blob/main/team.txt)
 
 ---
 
@@ -44,11 +39,14 @@ Part 2:
 * Storyboard
 * [CRC Cards - CRC cards for user stories](https://github.com/CMPUT301W26Cobalt/cobalt-events/wiki/Part-2:-CRC-Cards)
 
+---
 
 ## Project Part 3 Deliverables
 * [Sprint Planning Record](link-to-page)
 * [Updated UI Mockups & Storyboards](link-to-page)
 * [Object-Oriented Design (UML Diagrams)](link-to-page)
+
+---
 
 ## Project Part 4 Deliverables
 * [Final Product Backlog](link-to-page)
