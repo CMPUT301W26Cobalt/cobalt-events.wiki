@@ -16,8 +16,7 @@ We are building an Event Lottery System Android app that lets people fairly sign
 | nfong | nickfongg |
 
 # Meetings:
-* Meeting 1 
-* Eman please put hyperlinks here :)
+
 
 # Project Milestones 
 Part 1: 
