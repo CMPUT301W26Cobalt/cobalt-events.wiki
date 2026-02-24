@@ -16,7 +16,7 @@ We are building an Event Lottery System Android app that lets people fairly sign
 | nfong | nickfongg |
 
 # Meetings:
-* [meeting 1](https://github.com/CMPUT301W26Cobalt/cobalt-events/wiki/meeting-1)
+
 
 # Project Milestones 
 Part 1: 
