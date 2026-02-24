@@ -15,8 +15,6 @@ We are building an Event Lottery System Android app that lets people fairly sign
 | spuri2 | Shreyanshpuri |
 | nfong | nickfongg |
 
-## Meetings:
-
 ## Team Conventions & Guidelines
 * **Naming Conventions:** [Define your standards for Java classes, variables, and methods here]
 * **Folder Structure:** [Explain the function of each folder and the types of files they contain]
