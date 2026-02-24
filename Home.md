@@ -28,5 +28,31 @@ Part 2:
 * Addressing Feedback
 * Sprint Board
 * Storyboard
+
+## Team Conventions & Guidelines
+* **Naming Conventions:** [Define your standards for Java classes, variables, and methods here]
+* **Folder Structure:** [Explain the function of each folder and the types of files they contain]
+* **Commenting Standards:** [Define the minimum acceptable Javadoc/comments for each file]
+* **Merge Conflict Responsibility:** [Name the team member(s) responsible for resolving merge conflicts]
+
+---
+
+## Project Part 2 Deliverables
+* [Product Backlog](https://github.com/orgs/CMPUT301W26Cobalt/projects/1)
+* [User Interface Mockups & Storyboards](link-to-page)
+* [Object-Oriented Analysis (CRC Cards)](link-to-page)
+* Storyboard
 * [CRC Cards - CRC cards for user stories](https://github.com/CMPUT301W26Cobalt/cobalt-events/wiki/Part-2:-CRC-Cards)
+
+
+## Project Part 3 Deliverables
+* [Sprint Planning Record](link-to-page)
+* [Updated UI Mockups & Storyboards](link-to-page)
+* [Object-Oriented Design (UML Diagrams)](link-to-page)
+
+## Project Part 4 Deliverables
+* [Final Product Backlog](link-to-page)
+* [Final UI Mockups & Storyboards](link-to-page)
+* [Final UML Class Diagrams](link-to-page)
+
 
