@@ -29,5 +29,5 @@ Part 2:
 * Addressing Feedback
 * Sprint Board
 * Storyboard
-* CRC Cards
+* [CRC Cards - CRC cards for user stories](https://github.com/CMPUT301W26Cobalt/cobalt-events/wiki/Part-2:-CRC-Cards)
 
