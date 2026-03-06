@@ -14,6 +14,7 @@ We are building an Event Lottery System Android app that lets people fairly sign
 | eokusany | eokusany |
 | spuri2 | Shreyanshpuri |
 | nfong | nickfongg |
+| Siamshia|Siamshia|
 
 ## Team Conventions & Guidelines
 * **Naming Conventions:** [Define your standards for Java classes, variables, and methods here]
