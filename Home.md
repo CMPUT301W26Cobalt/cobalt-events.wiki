@@ -34,7 +34,7 @@ We are building an Event Lottery System Android app that lets people fairly sign
 * [Product Backlog](https://github.com/orgs/CMPUT301W26Cobalt/projects/1)
 * [User Interface Mockups & Storyboards](link-to-page)
 * [Object-Oriented Analysis (CRC Cards)](link-to-page)
-* [Storyboard](https://www.figma.com/board/tGhIYmMOSBdJy34ocadNyF/Cobalt-Project-Part-2?node-id=0-1&t=gLOu7OtNIVVJTQ2o-1)
+* [Storyboard] (https://www.figma.com/board/tGhIYmMOSBdJy34ocadNyF/Cobalt-Project-Part-2?node-id=0-1&t=gLOu7OtNIVVJTQ2o-1)
 * [CRC Cards - CRC cards for user stories](https://github.com/CMPUT301W26Cobalt/cobalt-events/wiki/Part-2:-CRC-Cards)
 
 ---
