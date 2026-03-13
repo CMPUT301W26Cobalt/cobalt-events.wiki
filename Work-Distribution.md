@@ -18,8 +18,8 @@
 
 | Task | Priority | Status |
 | :--- | :--- | :--- |
-| UI Wireframes | High | 🟢 Done |
-| Login Screen | Medium | 🟡 In Progress |
+|  | |  |
+|  |  | |
 
 </details>
 
@@ -28,8 +28,8 @@
 
 | Task | Priority | Status |
 | :--- | :--- | :--- |
-| Database Setup | High | 🟢 Done |
-| API Integration | Medium | ⚪ To Do |
+| | | |
+| | |  |
 
 </details>
 
@@ -38,6 +38,6 @@
 
 | Task | Priority | Status |
 | :--- | :--- | :--- |
-| Unit Testing | Low | ⚪ To Do |
+|  |  | |
 
 </details>
