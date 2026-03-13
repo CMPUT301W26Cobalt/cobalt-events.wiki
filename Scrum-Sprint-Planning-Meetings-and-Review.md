@@ -6,3 +6,8 @@
 [March 12 notes.pdf](https://github.com/user-attachments/files/25986489/March.12.notes.pdf)
 
 
+Current project state:
+
+23 user stories completed
+
+
