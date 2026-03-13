@@ -5,7 +5,7 @@
 
 | Task | Priority | Status |
 | :--- | :--- | :--- |
-| | | |
+| Welcome page | | |
 
 </details>
 
@@ -14,7 +14,7 @@
 
 | Task | Priority | Status |
 | :--- | :--- | :--- |
-| | | |
+|Notification user stories| | |
 
 </details>
 
