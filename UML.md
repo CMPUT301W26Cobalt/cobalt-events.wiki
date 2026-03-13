@@ -1,1 +1,1 @@
-<img width="4096" height="1591" alt="rLf1Tzku4RxhLynB3ok_ZPXsUrFQT6L9pYfrR5UoNrvF-o1oHA410GQ0v6ZpyjyBW8G42hHCRRs7vX9hvfi1C3EO6G3yMMaYzQPWFKqrGnYB9M4QfblaMi40HZ9TKusftaY4sotABSN7NazzfhmaaXHGalGpoN6XTqPQ6Y3XESC0eDOa4u-Kvx0YJ8MSb16bHbfBkjnedAM2B-Xl27yE8 (1)" src="https://github.com/user-attachments/assets/7303fc79-41de-4c09-9293-041d5e77734f" />
+![cobalt-events-overview](https://github.com/user-attachments/assets/6f40a952-acfb-4661-932a-6ee87b1409b5)
