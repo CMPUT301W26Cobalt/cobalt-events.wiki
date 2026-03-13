@@ -41,7 +41,7 @@ We are building an Event Lottery System Android app that lets people fairly sign
 
 ## Project Part 3 Deliverables
 * [Sprint Planning Record](link-to-page)
-* [Updated UI Mockups & Storyboards](https://www.figma.com/board/aYiKwnmRZ6VZttXx1KX4UH/Cobalt-Project-Part-3?node-id=0-1&p=f&t=O0Zh2xgvWNZnNU9Y-0)
+* [Updated UI Mockups & Storyboards](https://www.figma.com/board/aYiKwnmRZ6VZttXx1KX4UH/Cobalt-Project-Part-3?node-id=0-1&t=O0Zh2xgvWNZnNU9Y-1)
 * [Object-Oriented Design (UML Diagrams)](link-to-page)
 
 ---
