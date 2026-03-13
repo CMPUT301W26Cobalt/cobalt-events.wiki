@@ -5,7 +5,11 @@
 
 | Task | Priority | Status |
 | :--- | :--- | :--- |
-| Welcome page | | |
+| General Object Oriented Design | High | 🟢 |
+| Create XML Layouts | Medium | 🟢 |
+| Class Method Brainstorming | Medium | 🟢 |
+| Pull Request (PR) Reviews | High | 🟢 |
+| Unit Test Creation | High | 🟢 |
 
 </details>
 
