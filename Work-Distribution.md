@@ -18,8 +18,11 @@
 
 | Task | Priority | Status |
 | :--- | :--- | :--- |
-|Notification user stories| | |
-
+| Notification user stories| | |
+| Pull Request  Reviews | | 🟢 |
+| Edge Case testing | | |
+| User Stories/Requirements| | |
+| Meeting Documentation| | |
 </details>
 
 <details>
