@@ -1,3 +1,4 @@
+[Figma URL](https://www.figma.com/board/aYiKwnmRZ6VZttXx1KX4UH/Cobalt-Project-Part-3?node-id=0-1&t=O0Zh2xgvWNZnNU9Y-1)
 <img width="1631" height="335" alt="image" src="https://github.com/user-attachments/assets/46a0fa08-31ad-4885-89f9-5473bb1a432c" />
 <img width="1755" height="359" alt="image" src="https://github.com/user-attachments/assets/bb6cd942-e04d-457b-813b-6c28449a3860" />
 <img width="844" height="366" alt="image" src="https://github.com/user-attachments/assets/380e8651-f8a7-4737-af13-43011792f9e2" />
