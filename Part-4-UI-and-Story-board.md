@@ -1,5 +1,11 @@
 [FIGMA LINK](https://www.figma.com/board/aYiKwnmRZ6VZttXx1KX4UH/Cobalt-Project-Part-4?node-id=83-2&t=SRY7KxYW7A2OIPDv-1)
 
+<img width="592" height="319" alt="Screenshot 2026-04-06 at 4 57 21 PM" src="https://github.com/user-attachments/assets/da0d33e2-fa5f-4199-b5d1-2adc9875afbe" />
+<img width="739" height="481" alt="Screenshot 2026-04-06 at 4 57 28 PM" src="https://github.com/user-attachments/assets/d1810b63-f71d-48ea-a00a-726afeb28a5a" />
+<img width="548" height="412" alt="Screenshot 2026-04-06 at 4 57 32 PM" src="https://github.com/user-attachments/assets/12d6282f-0886-4731-b30e-97b5fb1fd97e" />
+<img width="669" height="292" alt="Screenshot 2026-04-06 at 4 57 37 PM" src="https://github.com/user-attachments/assets/2569b531-79cc-47eb-9131-b1f6376335e3" />
+
+
 <img width="1017" height="737" alt="image" src="https://github.com/user-attachments/assets/e4f45b64-06a7-492c-bd9d-62abc3e2bd6d" />
 <img width="1834" height="644" alt="image" src="https://github.com/user-attachments/assets/ad502d9d-a23d-49f7-bdb8-612da2e1328f" />
 <img width="1416" height="612" alt="image" src="https://github.com/user-attachments/assets/6c7cae02-567c-471c-8596-aa8db37b7d18" />
