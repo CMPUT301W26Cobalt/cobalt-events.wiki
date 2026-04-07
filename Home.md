@@ -48,7 +48,7 @@ We are building an Event Lottery System Android app that lets people fairly sign
 
 ## Project Part 4 Deliverables
 * [Final Product Backlog](link-to-page)
-* * [[Final UML Class Diagrams|Part-4-UML-diagram]]
+* [[Final UML Class Diagrams|Part-4-UML-diagram]]
 * [[Final UI Mockups & Storyboards|Part-4-UI-and-Story-board]]
 * **Sprint Planning Record**
   * [Sprint 1 – March 19](Sprint-1.pdf)
